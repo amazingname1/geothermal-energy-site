@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>系统结构 · 地热能源站</title>
+<meta name="description" content="地热发电系统结构：干蒸汽/闪蒸/双循环机组、取热不取水供暖回路、增强型地热系统EGS与地源热泵。">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="dot"></span>地热能源站</a>
+    <div class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="policy.html">国家政策</a>
+      <a href="status.html">国内外现状</a>
+      <a href="principle.html">基本原理</a>
+      <a href="system.html">系统结构</a>
+      <a href="application.html">实际应用</a>
+      <a href="future.html">未来展望</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <img class="pg-bg" src="assets/img/turbine_hall.jpg" alt="">
+  <div class="crumbs">模块 04 · <a href="index.html">首页</a> / 系统结构</div>
+  <h1>系统结构</h1>
+  <p class="lead">一口生产井、一套换热回路、一台汽轮机：地热系统的骨架并不复杂，复杂的是让它与地下储层和平相处——采得出、灌得回、用得净。</p>
+</header>
+
+<div class="article">
+  <h2>地热开发全流程</h2>
+  <p>一个地热项目从地下走到地上，大致分四步：</p>
+  <div class="steps">
+    <div class="step reveal"><span class="snum">1</span><h4>普查勘探</h4><p>地质调查、地球物理勘探和测温钻井，圈定地下热储位置、温度和水量。</p></div>
+    <div class="step reveal"><span class="snum">2</span><h4>钻井成井</h4><p>钻凿生产井提取热水或蒸汽，必要时同步钻凿回灌井，形成采灌配套。</p></div>
+    <div class="step reveal"><span class="snum">3</span><h4>取热利用</h4><p>井口流体经换热或直接输送，用于发电、采暖、工业加热或农业养殖。</p></div>
+    <div class="step reveal"><span class="snum">4</span><h4>监测回灌</h4><p>降温后的流体等量回灌同一储层，长期监测水位、压力和温度。</p></div>
+  </div>
+
+  <div class="fig-row">
+    <div class="figure">
+      <img src="assets/img/geosurvey.jpg" alt="技术人员开展电法勘探与数据采集">
+      <div class="cap"><b>图 4-1 技术人员开展电法勘探与数据采集。</b>普查勘探是开发的第一步（图：课程汇报 PPT 原图）</div>
+    </div>
+    <div class="figure">
+      <img src="assets/img/drilling_rig.jpg" alt="地热钻井施工">
+      <div class="cap"><b>图 4-2 地热钻井施工现场。</b>钻井深度与成本随温度品位而变（图：网络图片）</div>
+    </div>
+  </div>
+
+  <h2>地热发电系统结构</h2>
+  <p>典型的地热发电系统由<b>生产井、汽水分离器、汽轮机、发电机、冷凝与冷却系统、回灌井</b>组成：地下流体沿生产井提升至地面，分离后蒸汽推动汽轮机带动发电机发电；做完功的乏汽冷凝、降温后的热水等量回灌，维持储层压力。</p>
+  <div class="diagram">
+    <svg viewBox="0 0 820 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="地热发电系统结构图">
+      <defs>
+        <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#24333f"/><stop offset="100%" stop-color="#18242f"/></linearGradient>
+        <marker id="a3" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#ff7a2f"/></marker>
+        <marker id="a4" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#43c6b0"/></marker>
+        <marker id="a5" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#9fb0bf"/></marker>
+      </defs>
+      <!-- 地面线 -->
+      <line x1="40" y1="250" x2="790" y2="250" stroke="#5c7283" stroke-width="2" stroke-dasharray="12 6"/>
+      <text x="60" y="243" fill="#71839a" font-size="12">地面</text>
+      <!-- 生产井 -->
+      <line x1="120" y1="250" x2="120" y2="330" stroke="#e8eef4" stroke-width="5"/>
+      <path d="M104 330 L136 330 L130 312 L110 312 Z" fill="#ffb25e"/>
+      <text x="120" y="356" text-anchor="middle" fill="#ffd9b0" font-size="13" font-weight="bold">生产井（抽采）</text>
+      <text x="120" y="374" text-anchor="middle" fill="#71839a" font-size="11">150 ℃+ 热水/蒸汽</text>
+      <!-- 回灌井 -->
+      <line x1="700" y1="250" x2="700" y2="330" stroke="#43c6b0" stroke-width="5"/>
+      <path d="M684 330 L716 330 L710 312 L690 312 Z" fill="#43c6b0"/>
+      <text x="700" y="356" text-anchor="middle" fill="#a5e8dc" font-size="13" font-weight="bold">回灌井（等量注回）</text>
+      <text x="700" y="374" text-anchor="middle" fill="#71839a" font-size="11">维持储层压力水位</text>
+      <!-- 分离器 -->
+      <rect x="170" y="150" width="90" height="90" rx="45" fill="url(#b1)" stroke="#ff7a2f" stroke-width="1.5"/>
+      <text x="215" y="190" text-anchor="middle" fill="#ffd9b0" font-size="13" font-weight="bold">汽水</text>
+      <text x="215" y="208" text-anchor="middle" fill="#ffd9b0" font-size="13" font-weight="bold">分离器</text>
+      <!-- 汽轮机 -->
+      <rect x="310" y="150" width="100" height="90" rx="12" fill="url(#b1)" stroke="#43c6b0" stroke-width="1.5"/>
+      <text x="360" y="190" text-anchor="middle" fill="#a5e8dc" font-size="14" font-weight="bold">汽轮机</text>
+      <text x="360" y="210" text-anchor="middle" fill="#9fb0bf" font-size="11">蒸汽做功</text>
+      <!-- 发电机 -->
+      <rect x="460" y="150" width="100" height="90" rx="12" fill="url(#b1)" stroke="#43c6b0" stroke-width="1.5"/>
+      <text x="510" y="190" text-anchor="middle" fill="#a5e8dc" font-size="14" font-weight="bold">发电机</text>
+      <text x="510" y="210" text-anchor="middle" fill="#9fb0bf" font-size="11">机械能→电能</text>
+      <!-- 电网 -->
+      <rect x="620" y="150" width="110" height="90" rx="12" fill="url(#b1)" stroke="#ffd166" stroke-width="1.5"/>
+      <text x="675" y="185" text-anchor="middle" fill="#ffe9c4" font-size="14" font-weight="bold">电网</text>
+      <text x="675" y="206" text-anchor="middle" fill="#9fb0bf" font-size="11">24h 基荷供电</text>
+      <path d="M645 230 l-8 -12 h16 Z" fill="#ffd166"/>
+      <!-- 冷凝器 + 冷却塔 -->
+      <rect x="350" y="275" width="120" height="52" rx="10" fill="url(#b1)" stroke="#43c6b0" stroke-width="1.5"/>
+      <text x="410" y="305" text-anchor="middle" fill="#a5e8dc" font-size="13" font-weight="bold">冷凝器 / 冷却塔</text>
+      <!-- 管路线 -->
+      <line x1="120" y1="195" x2="170" y2="195" stroke="#ff7a2f" stroke-width="3" marker-end="url(#a3)"/>
+      <line x1="260" y1="195" x2="310" y2="195" stroke="#ff7a2f" stroke-width="3" marker-end="url(#a3)"/>
+      <line x1="410" y1="195" x2="460" y2="195" stroke="#ff7a2f" stroke-width="3" marker-end="url(#a3)"/>
+      <line x1="560" y1="195" x2="620" y2="195" stroke="#ff7a2f" stroke-width="3" marker-end="url(#a3)"/>
+      <!-- 乏汽下行 -->
+      <path d="M360 240 L360 275" stroke="#43c6b0" stroke-width="3" marker-end="url(#a4)"/>
+      <text x="372" y="262" fill="#71839a" font-size="11">乏汽冷凝</text>
+      <!-- 热水综合利用 -->
+      <line x1="215" y1="240" x2="215" y2="301" stroke="#ffb25e" stroke-width="2.5" marker-end="url(#a5)"/>
+      <text x="230" y="290" fill="#71839a" font-size="11">分离热水 → 梯级利用</text>
+      <!-- 回灌 -->
+      <path d="M470 301 L600 301 L600 250" stroke="#43c6b0" stroke-width="2.5" fill="none" marker-end="url(#a4)"/>
+      <line x1="700" y1="195" x2="700" y2="250" stroke="#43c6b0" stroke-width="3" marker-end="url(#a4)"/>
+      <text x="620" y="296" fill="#71839a" font-size="11">降温后流体</text>
+      <!-- 井口管线 -->
+      <path d="M120 250 L120 195" stroke="#ff7a2f" stroke-width="3"/>
+    </svg>
+    <div class="cap">图 4-3 地热发电系统结构示意：生产井 → 汽水分离器 → 汽轮机 → 发电机 → 电网，乏汽与热水冷凝回灌（自绘）</div>
+  </div>
+
+  <div class="figure">
+    <img src="assets/img/turbine_hall.jpg" alt="地热电站汽轮机与发电机组厂房">
+    <div class="cap"><b>图 4-4 地热电站汽轮机与发电机组厂房。</b>地热机组与火电机组结构相近，区别只在热源（图：课程汇报 PPT 原图）</div>
+  </div>
+
+  <h3>三种发电机组形式</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>形式</th><th>系统特点</th><th>适用条件</th></tr></thead>
+      <tbody>
+        <tr><td>干蒸汽发电</td><td>地下直接喷出高温干燥蒸汽，直接送入汽轮机；系统最简单、效率较高</td><td>天然干蒸汽田（较少见）</td></tr>
+        <tr><td>汽水分离（闪蒸）发电</td><td>井口喷出汽水混合物，先经分离器分开；蒸汽做功，分离热水再综合利用</td><td>高温湿蒸汽田</td></tr>
+        <tr><td>双循环发电</td><td>地下热水加热低沸点有机工质，工质汽化推动汽轮机，冷凝后闭环循环；减少直接排放</td><td>中低温地热田</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>地热供暖系统结构："取热不取水"</h2>
+  <p>现代地热供暖讲究<b>只取热、不取水</b>：地下热水并不直接进入供暖管网，而是通过板式换热器把热量传给二次侧循环水；降温后的地热水<b>等量注回同一热储层</b>（同层回灌），维持储层压力和水位。换热介质在井下闭环流动，既避免污染地下水，也防止水位下降。</p>
+  <div class="diagram">
+    <svg viewBox="0 0 820 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="地热供暖系统结构图">
+      <defs>
+        <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#24333f"/><stop offset="100%" stop-color="#18242f"/></linearGradient>
+        <marker id="a6" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#ff7a2f"/></marker>
+        <marker id="a7" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#43c6b0"/></marker>
+      </defs>
+      <line x1="40" y1="210" x2="790" y2="210" stroke="#5c7283" stroke-width="2" stroke-dasharray="12 6"/>
+      <text x="60" y="203" fill="#71839a" font-size="12">地面</text>
+      <!-- 生产井 -->
+      <line x1="150" y1="210" x2="150" y2="290" stroke="#e8eef4" stroke-width="5"/>
+      <path d="M134 290 L166 290 L160 272 L140 272 Z" fill="#ffb25e"/>
+      <text x="150" y="312" text-anchor="middle" fill="#ffd9b0" font-size="13" font-weight="bold">生产井</text>
+      <!-- 回灌井 -->
+      <line x1="650" y1="210" x2="650" y2="290" stroke="#43c6b0" stroke-width="5"/>
+      <path d="M634 290 L666 290 L660 272 L640 272 Z" fill="#43c6b0"/>
+      <text x="650" y="312" text-anchor="middle" fill="#a5e8dc" font-size="13" font-weight="bold">回灌井</text>
+      <!-- 板式换热器 -->
+      <rect x="300" y="100" width="180" height="80" rx="12" fill="url(#b2)" stroke="#ff7a2f" stroke-width="1.5"/>
+      <text x="390" y="136" text-anchor="middle" fill="#ffd9b0" font-size="14" font-weight="bold">板式换热器</text>
+      <text x="390" y="158" text-anchor="middle" fill="#9fb0bf" font-size="11">一次侧/二次侧隔离换热</text>
+      <!-- 热用户 -->
+      <rect x="560" y="60" width="190" height="70" rx="12" fill="url(#b2)" stroke="#ffd166" stroke-width="1.5"/>
+      <text x="655" y="91" text-anchor="middle" fill="#ffe9c4" font-size="14" font-weight="bold">热用户（城市管网）</text>
+      <text x="655" y="112" text-anchor="middle" fill="#9fb0bf" font-size="11">住宅 · 学校 · 医院</text>
+      <!-- 一次侧管线 -->
+      <line x1="150" y1="140" x2="300" y2="140" stroke="#ff7a2f" stroke-width="3" marker-end="url(#a6)"/>
+      <text x="225" y="132" fill="#71839a" font-size="11">热水供出</text>
+      <path d="M480 140 L580 140 L580 95" stroke="#ff7a2f" stroke-width="2.5" fill="none" marker-end="url(#a6)"/>
+      <text x="470" y="156" fill="#9fb0bf" font-size="11">二次侧供水（与地下水隔离）</text>
+      <path d="M655 130 L655 150 L520 150 L520 172" stroke="#43c6b0" stroke-width="2.5" fill="none" marker-end="url(#a7)"/>
+      <text x="560" y="168" fill="#9fb0bf" font-size="11">二次侧回水</text>
+      <path d="M390 180 L390 195 L150 195" stroke="#43c6b0" stroke-width="2.5" fill="none" marker-end="url(#a7)"/>
+      <text x="255" y="206" fill="#9fb0bf" font-size="11">降温后回灌</text>
+      <line x1="650" y1="140" x2="650" y2="210" stroke="#43c6b0" stroke-width="3" marker-end="url(#a7)"/>
+      <text x="662" y="180" fill="#71839a" font-size="11">同层等量回灌</text>
+      <rect x="80" y="255" width="720" height="46" rx="10" fill="rgba(67,198,176,0.08)" stroke="rgba(67,198,176,0.3)"/>
+      <text x="440" y="283" text-anchor="middle" fill="#a5e8dc" font-size="13">采灌平衡原则：只取热不取水 · 同层等量回灌 · 闭式循环 · 水位/压力/温度长期监测</text>
+    </svg>
+    <div class="cap">图 4-5 地热供暖系统结构示意："取热不取水"的闭式换热回路（自绘）</div>
+  </div>
+
+  <div class="fig-row">
+    <div class="figure">
+      <img src="assets/img/heating_station.jpg" alt="地热供暖换热站内的循环泵与管网">
+      <div class="cap"><b>图 4-6 地热供暖换热站内的循环泵与管网。</b>（图：课程汇报 PPT 原图）</div>
+    </div>
+    <div class="figure">
+      <img src="assets/img/heatexchanger_pipes.jpg" alt="换热站管道">
+      <div class="cap"><b>图 4-7 换热站管道。</b>一次侧与二次侧通过换热器隔离，地下水不直接进用户（图：网络图片）</div>
+    </div>
+  </div>
+
+  <h2>增强型地热系统（EGS）结构</h2>
+  <p>干热岩没有水或只有少量水，热量储存在致密高温岩体里。EGS 的做法是<b>向深部高压注水压裂裂隙、人工建造换热通道</b>：注入的冷水在裂缝网络中吸收岩石热量，再从生产井抽出形成循环采热。这是把"没有热水"的岩石变成热储的关键技术。</p>
+  <div class="diagram">
+    <svg viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="增强型地热系统EGS结构图">
+      <defs>
+        <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#24333f"/><stop offset="100%" stop-color="#18242f"/></linearGradient>
+        <marker id="a8" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#43c6b0"/></marker>
+        <marker id="a9" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#ff7a2f"/></marker>
+      </defs>
+      <line x1="40" y1="120" x2="790" y2="120" stroke="#5c7283" stroke-width="2" stroke-dasharray="12 6"/>
+      <text x="60" y="113" fill="#71839a" font-size="12">地面</text>
+      <!-- 深部岩体 -->
+      <rect x="60" y="200" width="700" height="130" rx="14" fill="rgba(255,122,47,0.07)" stroke="rgba(255,122,47,0.4)"/>
+      <text x="410" y="318" text-anchor="middle" fill="#ffb25e" font-size="13">高温致密岩体（干热岩，150～300 ℃+）</text>
+      <!-- 注入井 -->
+      <line x1="200" y1="120" x2="200" y2="210" stroke="#43c6b0" stroke-width="5"/>
+      <text x="200" y="90" text-anchor="middle" fill="#a5e8dc" font-size="13" font-weight="bold">注入井（高压注水）</text>
+      <line x1="200" y1="64" x2="200" y2="100" stroke="#43c6b0" stroke-width="2.5" marker-end="url(#a8)"/>
+      <text x="213" y="80" fill="#71839a" font-size="11">冷水注入</text>
+      <!-- 生产井 -->
+      <line x1="620" y1="120" x2="620" y2="210" stroke="#ff7a2f" stroke-width="5"/>
+      <text x="620" y="90" text-anchor="middle" fill="#ffd9b0" font-size="13" font-weight="bold">生产井（采出热水）</text>
+      <line x1="620" y1="64" x2="620" y2="100" stroke="#ff7a2f" stroke-width="2.5" marker-end="url(#a9)"/>
+      <text x="634" y="80" fill="#71839a" font-size="11">热水采出</text>
+      <!-- 人工裂隙 -->
+      <path d="M200 230 L270 205 L330 245 L400 215 L470 250 L540 220 L620 235" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="8 5"/>
+      <path d="M200 270 L280 250 L350 285 L430 255 L510 290 L580 262 L620 278" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="8 5" opacity="0.7"/>
+      <text x="410" y="210" text-anchor="middle" fill="#ffe9c4" font-size="12">人工压裂裂隙网络（换热通道）</text>
+      <!-- 地面电站 -->
+      <rect x="360" y="20" width="140" height="56" rx="12" fill="url(#b3)" stroke="#ff7a2f" stroke-width="1.5"/>
+      <text x="430" y="45" text-anchor="middle" fill="#ffd9b0" font-size="14" font-weight="bold">地面发电站</text>
+      <text x="430" y="65" text-anchor="middle" fill="#9fb0bf" font-size="11">换热 → 汽轮机 → 电网</text>
+      <line x1="430" y1="76" x2="430" y2="100" stroke="#9fb0bf" stroke-width="2"/>
+      <text x="452" y="112" fill="#71839a" font-size="11">闭式循环，不取水不排放</text>
+    </svg>
+    <div class="cap">图 4-8 增强型地热系统（EGS）结构示意：高压注水压裂裂隙，冷水吸热后从生产井采出（自绘）</div>
+  </div>
+
+  <h2>地源热泵系统结构</h2>
+  <p>地源热泵系统由<b>地下换热井（埋管）、热泵机组、室内末端</b>三部分组成：地面下埋设 U 型换热管，循环介质在管内与土壤交换热量；热泵机组消耗少量电能"搬运"热量；室内末端（地暖盘管或风机盘管）把冷热送到房间。夏季制冷、冬季供暖，一套系统覆盖全年冷热需求。</p>
+  <div class="diagram">
+    <svg viewBox="0 0 820 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="地源热泵系统结构图">
+      <defs>
+        <linearGradient id="b4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#24333f"/><stop offset="100%" stop-color="#18242f"/></linearGradient>
+        <marker id="aa" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#43c6b0"/></marker>
+        <marker id="ab" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#ffb25e"/></marker>
+      </defs>
+      <line x1="40" y1="130" x2="790" y2="130" stroke="#5c7283" stroke-width="2" stroke-dasharray="12 6"/>
+      <text x="60" y="123" fill="#71839a" font-size="12">地面</text>
+      <!-- 建筑 -->
+      <rect x="60" y="18" width="220" height="96" rx="12" fill="url(#b4)" stroke="#ffd166" stroke-width="1.5"/>
+      <text x="170" y="46" text-anchor="middle" fill="#ffe9c4" font-size="13" font-weight="bold">建筑（室内末端）</text>
+      <text x="170" y="68" text-anchor="middle" fill="#9fb0bf" font-size="11">地暖盘管 / 风机盘管</text>
+      <text x="170" y="90" text-anchor="middle" fill="#9fb0bf" font-size="11">冬暖夏凉</text>
+      <!-- 热泵机组 -->
+      <rect x="380" y="30" width="130" height="80" rx="12" fill="url(#b4)" stroke="#ff7a2f" stroke-width="1.5"/>
+      <text x="445" y="60" text-anchor="middle" fill="#ffd9b0" font-size="14" font-weight="bold">热泵机组</text>
+      <text x="445" y="82" text-anchor="middle" fill="#9fb0bf" font-size="11">少量电能搬运热量</text>
+      <!-- 埋管 -->
+      <path d="M445 110 L445 170 L400 170 L400 300 L490 300 L490 170" fill="none" stroke="#43c6b0" stroke-width="4"/>
+      <text x="445" y="146" text-anchor="middle" fill="#71839a" font-size="11">U 型换热管</text>
+      <text x="445" y="322" text-anchor="middle" fill="#71839a" font-size="11">浅层土壤恒温 ≈ 10～20 ℃</text>
+      <!-- 冬夏箭头 -->
+      <line x1="280" y1="52" x2="380" y2="52" stroke="#ffb25e" stroke-width="2.5" marker-end="url(#ab)"/>
+      <text x="330" y="44" text-anchor="middle" fill="#71839a" font-size="11">供暖/供冷</text>
+      <line x1="510" y1="52" x2="640" y2="52" stroke="#ffb25e" stroke-width="2.5" marker-end="url(#ab)"/>
+      <text x="575" y="44" text-anchor="middle" fill="#71839a" font-size="11">循环介质</text>
+      <rect x="640" y="18" width="150" height="96" rx="12" fill="url(#b4)" stroke="#43c6b0" stroke-width="1.5"/>
+      <text x="715" y="52" text-anchor="middle" fill="#a5e8dc" font-size="12" font-weight="bold">冬：取热</text>
+      <text x="715" y="74" text-anchor="middle" fill="#a5e8dc" font-size="12" font-weight="bold">夏：储热</text>
+      <text x="715" y="98" text-anchor="middle" fill="#9fb0bf" font-size="11">地下冬储夏用</text>
+    </svg>
+    <div class="cap">图 4-9 地源热泵系统结构示意：地下换热井 + 热泵机组 + 室内末端（自绘）</div>
+  </div>
+
+  <div class="figure">
+    <img src="assets/img/heatpump_construction.jpg" alt="小区地源热泵换热井施工现场">
+    <div class="cap"><b>图 4-10 小区地源热泵换热井施工现场。</b>换热井埋于地下，地面不占设备机位（图：课程汇报 PPT 原图）</div>
+  </div>
+
+  <div class="note"><b>结构设计的共性逻辑：</b>无论发电、供暖还是热泵，系统结构都围绕"<b>把热取出来、把热用干净、把水还回去</b>"三个环节展开——换热器与回灌井，正是地热区别于化石能源的两件标志性装备。</div>
+</div>
+
+<div class="article">
+  <h2>拓展学习：视频与研究文献</h2>
+  <p>以下为与"系统结构"主题相关的公开视频与研究文献：<b>视频可直接在站内播放</b>（需联网加载，来源哔哩哔哩），文献点击标题跳转查看。</p>
+  <h3>🎬 相关视频</h3>
+  <div class="video-grid">
+    <div class="video-card">
+      <div class="video-frame">
+        <iframe src="https://player.bilibili.com/player.html?bvid=BV1FSbje1Ew8&page=1&autoplay=0&danmaku=0" scrolling="no" frameborder="no" framespacing="0" allowfullscreen="true" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups" loading="lazy"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="ntitle">祝融环境地源热泵：一项引领能源变革的创新技术</div>
+        <div class="rmeta">哔哩哔哩 · 地源热泵系统工作原理讲解</div>
+      </div>
+    </div>
+    <div class="video-card">
+      <div class="video-frame">
+        <iframe src="https://player.bilibili.com/player.html?bvid=BV1Qh411y7tf&page=1&autoplay=0&danmaku=0" scrolling="no" frameborder="no" framespacing="0" allowfullscreen="true" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups" loading="lazy"></iframe>
+      </div>
+      <div class="video-info">
+        <div class="ntitle">魏在现场：中深层地热地埋管热泵供热系统视频图片合集</div>
+        <div class="rmeta">哔哩哔哩 · 中深层地埋管热泵供热系统实拍</div>
+      </div>
+    </div>
+  </div>
+  <h3>📚 研究文献</h3>
+  <div class="res-grid">
+    <div class="res-card">
+      <span class="ricon">📄</span>
+      <div class="rinfo">
+        <span class="rtitle"><a href="https://www.sciencedirect.com/science/article/abs/pii/S1359431126009300" target="_blank" rel="noopener">Ground source heat pump systems: recent advances and improved strategies for ground heat exchanger design parameters</a><span class="res-badge paper">期刊论文</span></span>
+        <div class="rmeta">Applied Thermal Engineering · 英文 · 地源热泵地埋管换热器设计研究</div>
+      </div>
+    </div>
+    <div class="res-card">
+      <span class="ricon">📄</span>
+      <div class="rinfo">
+        <span class="rtitle"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0375650525002664" target="_blank" rel="noopener">Latest trends and new approaches in ground source heat pump systems: performance, sustainability and future directions</a><span class="res-badge paper">综述</span></span>
+        <div class="rmeta">Sustainable Energy Technologies and Assessments · 英文 · 地源热泵系统综述</div>
+      </div>
+    </div>
+    <div class="res-card">
+      <span class="ricon">📄</span>
+      <div class="rinfo">
+        <span class="rtitle"><a href="https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120251200946697" target="_blank" rel="noopener">地热发电系统全寿命周期经济性研究</a><span class="res-badge paper">开放获取</span></span>
+        <div class="rmeta">OA 北大核心 · 中文 · 地热发电系统经济性分析</div>
+      </div>
+    </div>
+  </div>
+  <div class="note teal"><b>提示：</b>部分期刊文献页面为摘要入口，全文可在知网、万方或出版社官网获取。</div>
+</div>
+
+<div class="pager">
+  <a href="principle.html"><span class="dir">← 上一个模块</span><div class="ttl">基本原理</div></a>
+  <a class="next" href="application.html"><span class="dir">下一个模块 →</span><div class="ttl">实际应用</div></a>
+</div>
+
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <h4>地热能源站</h4>
+        <p>本模块系统示意图为本站自绘；照片来自课程汇报 PPT 与网络图库（换热站管道图：汇图网）。</p>
+      </div>
+      <div>
+        <h4>内容模块</h4>
+        <ul>
+          <li><a href="policy.html">国家政策</a></li>
+          <li><a href="status.html">国内外现状</a></li>
+          <li><a href="principle.html">基本原理</a></li>
+          <li><a href="system.html">系统结构</a></li>
+          <li><a href="application.html">实际应用</a></li>
+          <li><a href="future.html">未来展望</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资料来源</h4>
+        <ul>
+          <li>《地热能：来自地球内部的清洁动力》课程汇报</li>
+          <li>本页四张系统示意图为自绘</li>
+          <li>换热站管道图：汇图网</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 地热能源站 · 知识普及用途</div>
+  </div>
+</footer>
+
+<div id="progress"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
